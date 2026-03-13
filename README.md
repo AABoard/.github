@@ -1,7 +1,7 @@
 # .github
 <div align="center">
 
-<img src="https://aaboard.org/assets/img/logo.png" alt="AAB Logo" width="140"/>
+<img src="https://aaboard.org/assets/AAB transparent.png" alt="AAB Logo" width="140"/>
 
 # International AI Assessment Board (AAB)
 
